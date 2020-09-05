@@ -29,3 +29,6 @@ Disabling MLAT:
 ```
 sudo systemctl disable --now adsbexchange-mlat
 ```
+
+Addendum: The output from 30334 looks like beast with radarcape_gps timestamps, but the timestamps don't increase for each message as they should. Apparently FR24 somehow replaces the timestamps so MLAT won't work.
+Maybe there are different version out there who knows.
