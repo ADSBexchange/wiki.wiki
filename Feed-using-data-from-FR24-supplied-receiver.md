@@ -1,6 +1,6 @@
-Otherwise you'll need SSH access to another Linux / Raspberry Pi on the same network.
+You will need SSH access to another Linux / Raspberry Pi on the same network.
 
-Install the feed scripts:
+### Install the feed scripts:
  https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
 Edit the feed script configuration, use the following command:
@@ -22,10 +22,11 @@ Save: Ctrl-O and Enter and exit: Ctrl-X
 
 You will need to change the IP address after INPUT to the appropriate address.
 
+### Disabling MLAT:
+
 Please disable MLAT unless for some reason the synchronization works for you, check here:
 https://map.adsbexchange.com/mlat-map/
 
-Disabling MLAT:
 ```
 sudo systemctl disable --now adsbexchange-mlat
 ```
