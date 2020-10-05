@@ -4,4 +4,6 @@ If you're using the feed scripts and want to use another device on the network a
 
 #### [[FR24 supplied device|Feed-using-data-from-FR24-supplied-receiver]]
 
+#### [[FA blue|Feed-using-data-from-FA-blue]]
+
 #### [[Radarcape|Feed-using-Radarcape]]
