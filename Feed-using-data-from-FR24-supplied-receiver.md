@@ -35,4 +35,4 @@ Addendum: The output from 30334 looks like beast with radarcape_gps timestamps, 
 Maybe there are different version out there who knows.
 
 
-If you would like a local map display of the data including MLAT results from adsbexchange, you can install tar1090: https://github.com/wiedehopf/tar1090#tar1090
+If you would like a local map display of the data you can install tar1090: https://github.com/wiedehopf/tar1090#tar1090
