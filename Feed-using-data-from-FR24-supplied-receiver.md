@@ -22,6 +22,8 @@ Save: Ctrl-O and Enter and exit: Ctrl-X
 
 You will need to change the IP address after INPUT to the appropriate address.
 
+If you would like a local map display of the data you can install tar1090: https://github.com/wiedehopf/tar1090#tar1090
+
 ### Disabling MLAT:
 
 Please disable MLAT unless for some reason the synchronization works for you, check here:
@@ -33,6 +35,3 @@ sudo systemctl disable --now adsbexchange-mlat
 
 Addendum: The output from 30334 looks like beast with radarcape_gps timestamps, but the timestamps don't increase for each message as they should. Apparently FR24 somehow replaces the timestamps so MLAT won't work.
 Maybe there are different version out there who knows.
-
-
-If you would like a local map display of the data you can install tar1090: https://github.com/wiedehopf/tar1090#tar1090
