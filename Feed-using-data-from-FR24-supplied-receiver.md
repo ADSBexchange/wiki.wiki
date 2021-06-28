@@ -17,10 +17,15 @@ INPUT_TYPE="dump1090"
 change to:
 INPUT_TYPE="radarcape_gps"
 ```
+You will need to change the IP address after INPUT to the appropriate address.
 
 Save: Ctrl-O and Enter and exit: Ctrl-X
 
-You will need to change the IP address after INPUT to the appropriate address.
+After saving the changes, restart the feed client:
+```
+sudo systemctl restart adsbexchange-mlat adsbexchange-feed
+```
+
 
 If you would like a local map display of the data you can install tar1090: https://github.com/wiedehopf/tar1090#tar1090
 
