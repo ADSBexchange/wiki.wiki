@@ -22,6 +22,11 @@ INPUT_TYPE="radarcape_gps"
 
 Save: Ctrl-O and Enter and exit: Ctrl-X
 
+```
+sudo systemctl restart adsbexchange-feed adsbexchange-mlat
+```
+
+
 In case you are using a computer other than the Radarcape itself, you'll need to change the IP address after INPUT to the appropriate address.
 
 If you don't like errors in your system log you can do this modification:
