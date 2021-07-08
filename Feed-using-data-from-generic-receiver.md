@@ -14,11 +14,17 @@ change to:
 INPUT="192.168.X.XX:30005"
 ```
 
-Save: Ctrl-O and Enter and exit: Ctrl-X
-
 You will need to change the IP address after INPUT to the appropriate address.
 If the beast data is available on another port (unusual, also change the port).
 For the FA yellow receiver just use port 30005.
+
+Save: Ctrl-O and Enter and exit: Ctrl-X
+
+
+```
+sudo systemctl restart adsbexchange-feed adsbexchange-mlat
+
+```
 
 
 If you don't like errors in your system log you can do this modification:
