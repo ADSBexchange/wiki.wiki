@@ -17,6 +17,8 @@ INPUT_TYPE="dump1090"
 change to:
 INPUT_TYPE="radarcape_gps"
 ```
+You'll need to change the IP address after INPUT to the appropriate address.
+
 
 Save: Ctrl-O and Enter and exit: Ctrl-X
 
@@ -24,7 +26,6 @@ Save: Ctrl-O and Enter and exit: Ctrl-X
 sudo systemctl restart adsbexchange-feed adsbexchange-mlat
 ```
 
-You'll need to change the IP address after INPUT to the appropriate address.
 
 If you don't like errors in your system log you can do this modification:
 ```
