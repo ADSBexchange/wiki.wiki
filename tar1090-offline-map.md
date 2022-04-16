@@ -1,1 +1,16 @@
-asdf
+## Download the tiles (700 MB download, disk space required around 2 GB)
+```
+curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_offline.sh | sudo bash
+```
+
+### optional: Download extra detailed tiles (1.3 GB download, disk space required around 4 GB in addition to the tiles above)
+```
+curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_offline_10.sh | sudo bash
+```
+
+## Finish tar1090 integration
+
+Even with already installed tar1090, run the install / update script for tar1090, it will autodetect the tiles installed above:
+https://github.com/wiedehopf/tar1090#installation
+
+You should now have an offline map layer available using the map layer selection menu (top right of the map).
