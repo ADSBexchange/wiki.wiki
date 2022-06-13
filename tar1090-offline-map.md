@@ -1,3 +1,8 @@
+# Courtesy of adsbexchange, consider contributing your data!
+
+- Existing receiver: <https://github.com/adsbxchange/adsb-exchange#ads-b-exchange-setup-scripts-airplane>
+- New receiver: <https://www.adsbexchange.com/how-to-feed/adsbx-custom-pi-image/>
+
 ## Download the tiles (700 MB download, disk space required around 2 GB)
 ```
 curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_offline.sh | sudo bash
