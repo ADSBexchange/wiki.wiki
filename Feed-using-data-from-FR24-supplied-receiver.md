@@ -1,7 +1,10 @@
+NOTE: this page is only valid if fr24 sent / provided a receiver box, if you bought a pi yourself, just use these instructions instead: <https://github.com/ADSBexchange/feedclient/>
+
+
 You will need SSH access to another Linux / Raspberry Pi on the same network.
 
 ### Install the feed scripts:
- https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
+ https://github.com/ADSBexchange/feedclient/
 
 Edit the feed script configuration, use the following command:
 ```
