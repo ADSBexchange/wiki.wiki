@@ -9,7 +9,7 @@ curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_o
 ```
 
 ### 2. optional: Download extra detailed tiles (1.3 GB download, disk space required around 4 GB)
-This doesn't work without the no. 1 download!
+This doesn't work without step one.
 ```
 curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_offline_10.sh | sudo bash
 ```
