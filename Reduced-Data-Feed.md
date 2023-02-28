@@ -1,6 +1,6 @@
 ### This page assumes you have already installed the feed scripts
 
-https://github.com/adsbxchange/adsb-exchange#ads-b-exchange-setup-scripts-airplane
+https://github.com/adsbexchange/adsb-exchange#ads-b-exchange-setup-scripts-airplane
 
 ### Disable MLAT
 
