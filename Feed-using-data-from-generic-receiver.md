@@ -1,7 +1,7 @@
 You will need SSH access to another Linux / Raspberry Pi on the same network.
 
 ### Install the feed scripts:
- https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
+ https://github.com/adsbexchange/adsb-exchange#obtaining-and-using-the-scripts
 
 Edit the feed script configuration, use the following command:
 ```
