@@ -1,6 +1,6 @@
 # Courtesy of adsbexchange, consider contributing your data!
 
-- Existing receiver: <https://github.com/adsbxchange/adsb-exchange#ads-b-exchange-setup-scripts-airplane>
+- Existing receiver: <https://github.com/adsbexchange/adsb-exchange#ads-b-exchange-setup-scripts-airplane>
 - New receiver: <https://www.adsbexchange.com/how-to-feed/adsbx-custom-pi-image/>
 
 ## 1. Download the tiles (700 MB download, disk space required around 2 GB)
